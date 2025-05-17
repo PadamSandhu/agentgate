@@ -1,0 +1,31 @@
+{
+  "name": "agentgate",
+  "version": "0.9.0",
+  "description": "Hono HTTP proxy and Next.js UI for gating AI agent tool calls with HMAC-chained Macaroon tokens and SQLite approval queues.",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "dev:api": "node --experimental-strip-types src/server/index.ts",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "test": "vitest run && tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hono/node-server": "1.14.1",
+    "clsx": "2.1.1",
+    "hono": "4.7.9",
+    "next": "15.3.2",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "sql.js": "1.13.0",
+    "zod": "3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.17",
+    "@types/react": "19.1.4",
+    "@types/react-dom": "19.1.5",
+    "typescript": "5.8.3",
+    "vitest": "2.1.9"
+  }
+}
