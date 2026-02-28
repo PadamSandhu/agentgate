@@ -9,7 +9,8 @@
     "build": "next build",
     "start": "next start -p 3000",
     "test": "vitest run && tsc --noEmit",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "demo": "node --experimental-strip-types scripts/demo-agent-flow.ts"
   },
   "dependencies": {
     "@hono/node-server": "1.14.1",
