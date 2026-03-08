@@ -1,0 +1,24 @@
+services:
+  api:
+    build: .
+    command: node --experimental-strip-types src/server/index.ts
+    environment:
+      PORT: "4001"
+      AGENTGATE_DB_PATH: /data/agentgate.sqlite
+    ports:
+      - "4001:4001"
+    volumes:
+      - agentgate_data:/data
+
+  console:
+    build: .
+    command: npm run start
+    environment:
+      AGENTGATE_API_URL: http://api:4001
+    ports:
+      - "3000:3000"
+    depends_on:
+      - api
+
+volumes:
+  agentgate_data:
