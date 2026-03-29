@@ -1,7 +1,7 @@
 .PHONY: install dev dev-api build test typecheck demo clean
 
 install:
-	npm install --no-package-lock
+	npm install
 
 dev-api:
 	npm run dev:api

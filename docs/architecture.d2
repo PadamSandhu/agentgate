@@ -1,0 +1,28 @@
+direction: right
+
+agents: Agents {
+  direction: down
+  parent: Parent Agent
+  worker: Worker Subagent
+}
+
+proxy_zone: AgentGate Capability Proxy (:4001) {
+  direction: right
+  proxy: Hono Macaroon Proxy
+  consent: SQLite Step-Up Queue {
+    shape: queue
+  }
+  ledger: SHA-256 Receipt Chain {
+    shape: cylinder
+  }
+  proxy -> consent: mutating 202
+  proxy -> ledger: read-only allow
+  consent -> ledger: signed receipt
+}
+
+console: Next.js Consent UI (:3000)
+
+agents.parent -> proxy_zone.proxy: mint & attenuate
+agents.worker -> proxy_zone.proxy: invoke tool
+proxy_zone.consent -> console: SSE stream
+console -> proxy_zone.consent: approval nonce

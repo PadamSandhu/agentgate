@@ -18,9 +18,9 @@ a { color: inherit; text-decoration: none; }
 .ag-shell { min-height: 100vh; display: flex; flex-direction: column; }
 .ag-topbar { border-bottom: 1px solid var(--border); background: rgba(17, 24, 34, 0.92); backdrop-filter: blur(8px); position: sticky; top: 0; z-index: 20; }
 .ag-topbar-inner { max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
-.ag-brand { display: flex; align-items: center; gap: 12px; }
-.ag-logo { width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--accent); background: rgba(56, 189, 248, 0.12); color: var(--accent); display: inline-flex; align-items: center; justify-content: center; font-family: var(--mono); font-size: 13px; font-weight: 700; }
-.ag-brand-title { font-size: 15px; font-weight: 700; letter-spacing: -0.02em; }
+.ag-brand { display: flex; align-items: center; gap: 10px; }
+.ag-brand-title { font-size: 16px; font-weight: 700; letter-spacing: -0.02em; display: flex; align-items: center; gap: 6px; }
+.ag-brand-prompt { font-family: var(--mono); font-size: 13px; color: var(--accent); font-weight: 600; }
 .ag-brand-sub { font-size: 12px; color: var(--muted); }
 .ag-nav { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .ag-nav-link { padding: 6px 12px; border-radius: 6px; font-size: 13px; font-weight: 500; color: var(--muted); border: 1px solid transparent; transition: all 0.15s ease; }

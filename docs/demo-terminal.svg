@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 350" width="880" height="350" role="img" aria-label="AgentGate Macaroon delegation and step-up consent terminal demo">
+  <style>
+    .bg { fill: #1e1e2e; }
+    .bar { fill: #181825; }
+    .border { fill: none; stroke: #313244; stroke-width: 1.5; }
+    .title { fill: #a6adc8; font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .t { font: 13px "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace; fill: #cdd6f4; white-space: pre; }
+    .prompt { fill: #a6e3a1; font-weight: 700; }
+    .cmd { fill: #89b4fa; }
+    .ok { fill: #a6e3a1; font-weight: 600; }
+    .warn { fill: #f9e2af; font-weight: 600; }
+    .bad { fill: #f38ba8; font-weight: 600; }
+    .id { fill: #89dceb; }
+    .muted { fill: #7f849c; }
+    .cursor { fill: #f5e0dc; animation: blink 1s step-end infinite; }
+    .l1 { animation: k1 14s linear infinite; }
+    .l2 { animation: k2 14s linear infinite; }
+    .l3 { animation: k3 14s linear infinite; }
+    .l4 { animation: k4 14s linear infinite; }
+    .l5 { animation: k5 14s linear infinite; }
+    .l6 { animation: k6 14s linear infinite; }
+    .l7 { animation: k7 14s linear infinite; }
+    .l8 { animation: k8 14s linear infinite; }
+    .l9 { animation: k9 14s linear infinite; }
+    @keyframes k1 { 0%, 3%  { opacity: 0; } 4%,  94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes k2 { 0%, 7%  { opacity: 0; } 8%,  94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes k3 { 0%, 11% { opacity: 0; } 12%, 94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes k4 { 0%, 15% { opacity: 0; } 16%, 94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes k5 { 0%, 19% { opacity: 0; } 20%, 94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes k6 { 0%, 23% { opacity: 0; } 24%, 94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes k7 { 0%, 27% { opacity: 0; } 28%, 94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes k8 { 0%, 31% { opacity: 0; } 32%, 94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes k9 { 0%, 35% { opacity: 0; } 36%, 94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes blink {
+      0%, 50% { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .l1, .l2, .l3, .l4, .l5, .l6, .l7, .l8, .l9 { opacity: 1; animation: none; }
+      .cursor { animation: none; }
+    }
+  </style>
+  <rect class="bg" x="1" y="1" width="878" height="348" rx="12" />
+  <path class="bar" d="M1,13 A12,12 0 0,1 13,1 L867,1 A12,12 0 0,1 879,13 L879,36 L1,36 Z" />
+  <line x1="1" y1="36" x2="879" y2="36" stroke="#313244" stroke-width="1" />
+  <rect class="border" x="1" y="1" width="878" height="348" rx="12" />
+  <circle cx="22" cy="18" r="6" fill="#FF5F56" />
+  <circle cx="42" cy="18" r="6" fill="#FFBD2E" />
+  <circle cx="62" cy="18" r="6" fill="#27C93F" />
+  <text class="title" x="440" y="22" text-anchor="middle">zsh — agentgate demo — 96×18</text>
+
+  <text class="t" x="24" y="66"><tspan class="prompt">➜</tspan> <tspan class="cmd">npm run demo</tspan></text>
+  <text class="t l1" x="24" y="96"><tspan class="muted">1.</tspan> Minted root Macaroon: <tspan class="id">tok_c49f709fe00c1bfb6e0d1358d5711aa4</tspan></text>
+  <text class="t l2" x="24" y="120"><tspan class="muted">2.</tspan> Attenuated zero-server chain: <tspan class="id">9 caveats</tspan></text>
+  <text class="t l3" x="24" y="144"><tspan class="muted">3.</tspan> Read tool orders.get -&gt; <tspan class="ok">executed (POLICY_ALLOWED)</tspan></text>
+  <text class="t l4" x="24" y="168"><tspan class="muted">4.</tspan> Over-cap refund -&gt; <tspan class="bad">denied (CAVEAT_VIOLATION)</tspan></text>
+  <text class="t l5" x="24" y="192"><tspan class="muted">5.</tspan> Compliant refund -&gt; <tspan class="warn">202 step_up_required</tspan> (<tspan class="id">consentId=cns_d107945f264ac919030c</tspan>)</text>
+  <text class="t l6" x="24" y="216"><tspan class="muted">6.</tspan> Human approved once -&gt; <tspan class="id">nonce=nce_57946406571ea08e2970ed8e</tspan></text>
+  <text class="t l7" x="24" y="240"><tspan class="muted">7.</tspan> Executed with consent -&gt; <tspan class="ok">executed (EXECUTED_WITH_CONSENT)</tspan></text>
+  <text class="t l8" x="24" y="264"><tspan class="muted">8.</tspan> Replay attempt -&gt; <tspan class="bad">denied (CONSENT_REPLAY_DETECTED)</tspan></text>
+  <text class="t l9" x="24" y="288"><tspan class="muted">9.</tspan> Receipt chain <tspan class="ok">valid=true</tspan>, count=<tspan class="id">6</tspan>, head=<tspan class="id">d4f4006a9b98c8dd...</tspan></text>
+  <g class="l9">
+    <text class="t" x="24" y="320"><tspan class="prompt">➜</tspan> </text>
+    <rect class="cursor" x="44" y="308" width="8" height="15" rx="1" />
+  </g>
+</svg>

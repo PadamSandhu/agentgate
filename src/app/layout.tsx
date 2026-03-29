@@ -17,9 +17,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <header className="ag-topbar">
             <div className="ag-topbar-inner">
               <Link href="/" className="ag-brand">
-                <span className="ag-logo">AG</span>
                 <div>
-                  <div className="ag-brand-title">AgentGate</div>
+                  <div className="ag-brand-title">
+                    <span className="ag-brand-prompt">proxy://</span>AgentGate
+                  </div>
                   <div className="ag-brand-sub">Macaroon Capability Proxy &amp; Consent Firewall</div>
                 </div>
               </Link>
