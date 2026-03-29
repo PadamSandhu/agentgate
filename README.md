@@ -16,6 +16,22 @@ npm run dev:api
 npm run dev
 ```
 
+## HTTP Routes
+
+- `GET /api/health`
+- `POST /api/v1/tokens/mint` / `POST /api/v1/tokens/attenuate`
+- `POST /api/v1/tokens/revoke` / `POST /api/v1/tokens/inspect`
+- `POST /api/v1/proxy/invoke`
+- `GET /api/v1/consents` / `POST /api/v1/consents/:id/decide`
+- `GET /api/v1/receipts` / `GET /api/v1/receipts/verify`
+- `GET /api/v1/events`
+
+## Tests
+
+```bash
+npm test
+```
+
 ## License
 
 MIT
