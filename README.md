@@ -83,3 +83,8 @@ npm run dev
 ```bash
 npm test
 ```
+
+## Related Video & Author
+
+- Video explainer: [Why OAuth Breaks for AI Agents (And What Replaces It)](https://youtu.be/zaPccVZzvqM) ([Watch page](https://padamjitsandhu.com/videos/oauth-ai-agents/))
+- Built by [Padamjit (Padam) Sandhu](https://padamjitsandhu.com/) ([YouTube](https://www.youtube.com/@PadamSandhu) · [ORCID](https://orcid.org/0009-0007-1494-9638)). Personal open-source project; opinions and code are my own.
